@@ -10,6 +10,8 @@ namespace minepro
     {
         static void Main(string[] args)
         {
+            Console.WriteLine(  "nnnnnnnnnn");
+            Console.WriteLine(  "tttttttttttttt");
         }
     }
 }
